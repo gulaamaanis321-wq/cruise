@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JogjaCruise - Rental Mobil Yogyakarta
 
-## Getting Started
+Website rental mobil untuk Wisatawan & Traveler di Yogyakarta. Dibuat dengan Next.js 14, Tailwind CSS, dan design system dark theme dengan accent orange.
 
-First, run the development server:
+## 🚗 Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Buka [http://localhost:3000](http://localhost:3000) untuk melihat website.
+
+## ✨ Features
+
+### Pages
+- **Homepage** - Hero, Fleet Preview, Why Us, Paket Tour, Testimonials, FAQ, CTA
+- **Armada** - Daftar mobil lengkap dengan filter dan sorting
+- **Paket Tour** - Paket tour siap pakai
+- **Booking** - Form booking 4-step dengan kalkulasi harga
+- **Tentang** - About page dengan company story
+- **Kontak** - Contact form dan informasi kontak
+
+### Components
+- Dark theme dengan accent orange (#f97316)
+- Glassmorphism navigation
+- Floating WhatsApp button
+- Scroll progress bar
+- Fade-in animations
+- Responsive design (mobile-first)
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Fonts**: Clash Display, Satoshi (via Fontshare)
+
+## 📁 Project Structure
+
+```
+jogja-cruise/
+├── app/
+│   ├── layout.tsx          # Root layout
+│   ├── page.tsx            # Homepage
+│   ├── globals.css         # Global styles
+│   ├── armada/page.tsx     # Fleet listing
+│   ├── paket/page.tsx     # Tour packages
+│   ├── booking/page.tsx    # Booking form
+│   ├── tentang/page.tsx    # About page
+│   └── kontak/page.tsx     # Contact page
+├── components/
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   ├── Hero.tsx
+│   ├── FleetPreview.tsx
+│   ├── WhyUs.tsx
+│   ├── PaketPreview.tsx
+│   ├── Testimonials.tsx
+│   ├── FAQ.tsx
+│   ├── CTA.tsx
+│   ├── WhatsAppFloat.tsx
+│   └── ScrollProgress.tsx
+└── tailwind.config.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Install dependencies
+npm install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Run development server
+npm run dev
 
-## Learn More
+# Build for production
+npm run build
 
-To learn more about Next.js, take a look at the following resources:
+# Start production server
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📋 PRD
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Lihat file `PRD-RENTAL-MOBIL-JOGJA.md` untuk detail product requirements document.
 
-## Deploy on Vercel
+## 🎨 Design System
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Colors
+```css
+--background: #0a0a0a (deep black)
+--primary: #f97316 (orange)
+--secondary: #fbbf24 (golden)
+--text-primary: #ffffff
+--text-secondary: rgba(255,255,255,0.6)
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Typography
+- Headings: Clash Display
+- Body: Satoshi
+
+## 📝 Catatan Development
+
+### Phase 1 (MVP) - DONE ✅
+- Homepage dengan semua sections
+- Fleet listing dengan filter
+- Paket tour listing
+- Booking form 4-step
+- About & Contact pages
+- WhatsApp integration
+- Responsive design
+
+### Phase 2 - Next Steps
+- [ ] Detail page untuk setiap mobil
+- [ ] Calendar availability untuk booking
+- [ ] Database integration (Supabase)
+- [ ] Admin dashboard
+- [ ] Email notifications
+- [ ] Payment integration
+
+## 📞 Contact
+
+- WhatsApp: +62 812-3456-7890
+- Email: info@jogjacruise.com
+- Location: Jl. Malioboro, Yogyakarta
+
+---
+
+Built with ❤️ for Yogyakarta travelers
